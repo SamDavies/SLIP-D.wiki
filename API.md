@@ -47,3 +47,19 @@ Returns:
 401 - Lock doesn’t belong to user
 
 404 - Lock doesn’t exist 
+
+GET
+**/check/<int:lock_id>**
+
+Returns:
+
+200 - Lock is open
+
+423 - Lock is closed
+
+401 - Bad user Credentials 
+
+404 - Lock doesn't exist
+
+403 - Lock doesn’t belong to user
+
