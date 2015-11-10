@@ -32,6 +32,7 @@ Example POST request to `/user`:
   "headers": {                                                                                                                                                                                    
     "Accept": "*/*",                                                                                                                                                                              
     "Accept-Encoding": "gzip, deflate",                                                                                                                                                           
+    "Authorization": "Basic ZW1haWxAc2VydmVyLmNvbTpwYXNzd29yZA==",                                                                                                                                
     "Content-Length": "74",                                                                                                                                                                       
     "Content-Type": "application/x-www-form-urlencoded",                                                                                                                                          
     "Host": "httpbin.org",                                                                                                                                                                        
@@ -40,7 +41,7 @@ Example POST request to `/user`:
   "json": null,                                                                                                                                                                                   
   "origin": "192.41.131.250",                                                                                                                                                                     
   "url": "http://httpbin.org/post"                                                                                                                                                                
-}
+} 
 ```
 
 # Endpoints
