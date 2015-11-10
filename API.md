@@ -14,6 +14,35 @@ $ API_ENDPOINT=/lock
 $ curl -X $API_METHOD --header "Authorization: Basic $(python -c "from base64 import b64encode; import sys; sys.stdout.write(b64encode('$API_USERNAME:$API_PASSWORD'));")" "http://slip-d-3.herokuapp.com$API_ENDPOINT" -v
 ```
 
+# Example POST Request
+
+Example POST request to `/user`:
+
+```json
+{                                                                                                                                                                                                 
+  "args": {},                                                                                                                                                                                     
+  "data": "",                                                                                                                                                                                     
+  "files": {},                                                                                                                                                                                    
+  "form": {                                                                                                                                                                                       
+    "email": "email@server.com",                                                                                                                                                                  
+    "first_name": "Joe",                                                                                                                                                                          
+    "last_name": "Bloggs",                                                                                                                                                                        
+    "password": "password"                                                                                                                                                                        
+  },                                                                                                                                                                                              
+  "headers": {                                                                                                                                                                                    
+    "Accept": "*/*",                                                                                                                                                                              
+    "Accept-Encoding": "gzip, deflate",                                                                                                                                                           
+    "Content-Length": "74",                                                                                                                                                                       
+    "Content-Type": "application/x-www-form-urlencoded",                                                                                                                                          
+    "Host": "httpbin.org",                                                                                                                                                                        
+    "User-Agent": "python-requests/2.8.1"                                                                                                                                                         
+  },                                                                                                                                                                                              
+  "json": null,                                                                                                                                                                                   
+  "origin": "192.41.131.250",                                                                                                                                                                     
+  "url": "http://httpbin.org/post"                                                                                                                                                                
+}
+```
+
 # Endpoints
 
 POST 
@@ -76,4 +105,3 @@ Returns:
 404 - Lock doesn't exist
 
 403 - Lock doesn’t belong to user
-
