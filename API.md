@@ -11,7 +11,7 @@ $ API_USERNAME=your@username.com
 $ API_PASSWORD=yourpassword1234
 $ API_METHOD=GET
 $ API_ENDPOINT=/lock
-$ curl -X $API_METHOD --header "Authorization: Basic $(python -c "from base64 import b64encode; import sys; sys.stdout.write(b64encode('$API_USERNAME:$API_PASSWORD'));")" "http://slip-d.herokuapp.com$API_ENDPOINT" -v
+$ curl -X $API_METHOD --header "Authorization: Basic $(python -c "from base64 import b64encode; import sys; sys.stdout.write(b64encode('$API_USERNAME:$API_PASSWORD'));")" "http://slip-d-3.herokuapp.com$API_ENDPOINT" -v
 ```
 
 # Endpoints
